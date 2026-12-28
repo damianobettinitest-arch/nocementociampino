@@ -17,3 +17,25 @@ table{width:100%;border-collapse:collapse;margin:26px 0;font-size:.98rem}th{back
 .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:26px}.card{border:1px solid var(--line);border-radius:20px;overflow:hidden;box-shadow:0 12px 32px rgba(6,78,59,.09)}.card div{padding:22px}.card h2{font-family:"Playfair Display",Georgia,serif;line-height:1.25;margin:.3em 0}.card h2 a{color:var(--deep);text-decoration:none}.tag{color:var(--pd);font-weight:800;text-transform:uppercase;font-size:.78rem;letter-spacing:.1em}
 footer{background:var(--deep);color:#d1fae5;padding:38px 0}footer a{color:#fff}
 @media(max-width:640px){.links{gap:12px;font-size:.94rem}.logo span{display:none}.hero{padding:44px 0 36px}table{font-size:.9rem}th,td{padding:9px}}
+
+.listen{background:linear-gradient(135deg,var(--deep),var(--pd));color:#fff;border-radius:18px;padding:20px 22px;margin:28px 0;box-shadow:0 14px 34px rgba(6,78,59,.2)}
+.listen h2{color:#fff!important;font-family:Outfit,system-ui,sans-serif!important;font-size:1.25rem!important;margin:0 0 4px!important}
+.listen p{margin:4px 0 14px;color:#d1fae5;font-size:.98rem!important}
+.listen-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+.listen button,.listen select{font:inherit;font-weight:800;border-radius:999px;border:2px solid #fff;padding:10px 18px;min-height:48px;cursor:pointer}
+.listen button[data-listen-play]{background:var(--accent);border-color:var(--accent);color:#451a03}
+.listen button[data-listen-stop]{background:transparent;color:#fff}
+.listen button:disabled{opacity:.45;cursor:not-allowed}
+.listen label{font-weight:700;display:flex;gap:8px;align-items:center}
+.listen select{background:#fff;color:var(--deep);padding:8px 12px}
+.listen-progress{height:8px;background:rgba(255,255,255,.28);border-radius:99px;overflow:hidden;margin:16px 0 8px}
+.listen-progress span{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .4s}
+.listen-status{font-weight:700;color:#fff!important;margin:0!important}
+.listen-note{font-size:.88rem!important;margin:6px 0 0!important}
+.listening-now{background:#fef9c3;border-radius:8px;box-shadow:0 0 0 6px #fef9c3}
+.preferred{background:var(--light);border:1px solid var(--line);border-radius:18px;padding:22px;margin:34px 0}
+.preferred h2{margin-top:0!important}
+.preferred .fallback{display:inline-block;margin-top:10px;font-weight:800}
+footer .preferred{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#ecfdf5}
+footer .preferred h2{color:#fff}
+@media(max-width:640px){.listen-controls button{flex:1}.listen label{width:100%;justify-content:space-between}}
