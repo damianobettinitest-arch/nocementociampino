@@ -18,24 +18,22 @@ table{width:100%;border-collapse:collapse;margin:26px 0;font-size:.98rem}th{back
 footer{background:var(--deep);color:#d1fae5;padding:38px 0}footer a{color:#fff}
 @media(max-width:640px){.links{gap:12px;font-size:.94rem}.logo span{display:none}.hero{padding:44px 0 36px}table{font-size:.9rem}th,td{padding:9px}}
 
-.listen{background:linear-gradient(135deg,var(--deep),var(--pd));color:#fff;border-radius:18px;padding:20px 22px;margin:28px 0;box-shadow:0 14px 34px rgba(6,78,59,.2)}
-.listen h2{color:#fff!important;font-family:Outfit,system-ui,sans-serif!important;font-size:1.25rem!important;margin:0 0 4px!important}
-.listen p{margin:4px 0 14px;color:#d1fae5;font-size:.98rem!important}
-.listen-controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center}
-.listen button,.listen select{font:inherit;font-weight:800;border-radius:999px;border:2px solid #fff;padding:10px 18px;min-height:48px;cursor:pointer}
-.listen button[data-listen-play]{background:var(--accent);border-color:var(--accent);color:#451a03}
-.listen button[data-listen-stop]{background:transparent;color:#fff}
-.listen button:disabled{opacity:.45;cursor:not-allowed}
-.listen label{font-weight:700;display:flex;gap:8px;align-items:center}
-.listen select{background:#fff;color:var(--deep);padding:8px 12px}
-.listen-progress{height:8px;background:rgba(255,255,255,.28);border-radius:99px;overflow:hidden;margin:16px 0 8px}
-.listen-progress span{display:block;height:100%;width:0;background:var(--accent);border-radius:99px;transition:width .4s}
-.listen-status{font-weight:700;color:#fff!important;margin:0!important}
-.listen-note{font-size:.88rem!important;margin:6px 0 0!important}
+
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.listen{position:relative;display:flex;align-items:center;gap:10px;margin:-14px 0 30px;padding:8px 10px;background:#fff;border:1px solid var(--line);border-radius:999px;box-shadow:0 8px 24px rgba(6,78,59,.10)}
+.listen-play{display:flex;align-items:center;gap:7px;border:0;background:var(--deep);color:#fff;font:inherit;font-weight:800;font-size:.95rem;padding:9px 16px 9px 12px;border-radius:999px;cursor:pointer;min-height:42px;transition:background .2s,transform .15s}
+.listen-play:hover{background:var(--pd)} .listen-play:active{transform:scale(.97)}
+.listen-play svg{width:18px;height:18px;fill:currentColor;flex:none}
+.listen-track{flex:1;height:5px;background:var(--line);border-radius:99px;overflow:hidden;min-width:30px}
+.listen-track span{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--p),var(--accent));border-radius:99px;transition:width .4s}
+.listen-time{font-size:.85rem;font-weight:700;color:var(--gray);white-space:nowrap}
+.listen-rate{font:inherit;font-weight:800;font-size:.88rem;color:var(--deep);background:var(--light);border:1px solid var(--line);border-radius:999px;padding:8px 6px;cursor:pointer;min-height:42px}
+.listen-icon-btn{display:grid;place-items:center;width:42px;height:42px;flex:none;border:1px solid var(--line);background:#fff;color:var(--deep);border-radius:50%;cursor:pointer;transition:background .2s,color .2s}
+.listen-icon-btn:hover:not(:disabled){background:var(--light);color:var(--pd)}
+.listen-icon-btn:disabled{opacity:.35;cursor:not-allowed}
+.listen-icon-btn svg{width:18px;height:18px;fill:currentColor}
+.listen button:focus-visible,.listen select:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.listen-tip{position:absolute;right:8px;top:calc(100% + 10px);z-index:20;width:min(320px,calc(100vw - 48px));background:var(--dark);color:#f1f5f9;font-size:.9rem;line-height:1.55;padding:14px 16px;border-radius:14px;box-shadow:0 16px 40px rgba(15,23,42,.28)}
+.listen-tip::before{content:"";position:absolute;top:-6px;right:26px;width:12px;height:12px;background:var(--dark);transform:rotate(45deg)}
 .listening-now{background:#fef9c3;border-radius:8px;box-shadow:0 0 0 6px #fef9c3}
-.preferred{background:var(--light);border:1px solid var(--line);border-radius:18px;padding:22px;margin:34px 0}
-.preferred h2{margin-top:0!important}
-.preferred .fallback{display:inline-block;margin-top:10px;font-weight:800}
-footer .preferred{background:rgba(255,255,255,.08);border-color:rgba(255,255,255,.25);color:#ecfdf5}
-footer .preferred h2{color:#fff}
-@media(max-width:640px){.listen-controls button{flex:1}.listen label{width:100%;justify-content:space-between}}
+@media(max-width:640px){.listen{gap:7px;padding:7px 8px}.listen-play{padding:9px 13px 9px 10px}.listen-time{display:none}.listen-rate{padding:8px 2px}}
