@@ -1,0 +1,10 @@
+(()=>{const bar=document.querySelector("[data-read-progress]"),top=document.querySelector("[data-to-top]");
+const onScroll=()=>{const h=document.documentElement,max=h.scrollHeight-h.clientHeight;if(bar)bar.style.width=(max>0?Math.min(100,h.scrollTop/max*100):0)+"%";if(top)top.classList.toggle("show",h.scrollTop>700)};
+addEventListener("scroll",onScroll,{passive:true});onScroll();
+if(top)top.addEventListener("click",()=>scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"}));
+document.querySelectorAll("[data-copy-link]").forEach(b=>b.addEventListener("click",async()=>{const old=b.querySelector("[data-copy-label]");try{await navigator.clipboard.writeText(location.href);if(old)old.textContent="Link copiato"}catch(e){prompt("Copia il link:",location.href)}setTimeout(()=>{if(old)old.textContent="Copia link"},2200)}));
+document.querySelectorAll("[data-related]").forEach(sec=>{const track=sec.querySelector("[data-related-track]"),prev=sec.querySelector("[data-related-prev]"),next=sec.querySelector("[data-related-next]");if(!track)return;
+const step=()=>Math.min(track.clientWidth*.9,360),upd=()=>{if(prev)prev.disabled=track.scrollLeft<8;if(next)next.disabled=track.scrollLeft>track.scrollWidth-track.clientWidth-8};
+if(prev)prev.addEventListener("click",()=>track.scrollBy({left:-step(),behavior:"smooth"}));
+if(next)next.addEventListener("click",()=>track.scrollBy({left:step(),behavior:"smooth"}));
+track.addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);upd()});})();
