@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://nocementociampino.it/blog/suolo-ecosistema-vivo-impermeabilizzazione/</loc>
+    <news:news>
+      <news:publication>
+        <news:name>No Cemento Ciampino</news:name>
+        <news:language>it</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T15:30:00+01:00</news:publication_date>
+      <news:title>Il suolo è un ecosistema vivo: perché coprirlo di cemento spegne funzioni che non vediamo</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://nocementociampino.it/blog/ambiente-costituzione-italiana-articoli-9-41/</loc>
     <news:news>
       <news:publication>
@@ -32,17 +43,6 @@
       </news:publication>
       <news:publication_date>2027-01-01T08:30:00+01:00</news:publication_date>
       <news:title>Servizi ecosistemici: che cosa sono e perché non sono soltanto un prezzo della natura</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://nocementociampino.it/blog/rachel-carson-primavera-silenziosa-pesticidi/</loc>
-    <news:news>
-      <news:publication>
-        <news:name>No Cemento Ciampino</news:name>
-        <news:language>it</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T15:30:00+01:00</news:publication_date>
-      <news:title>Rachel Carson non chiese di vietare tutti i pesticidi: che cosa scrisse davvero in Primavera silenziosa</news:title>
     </news:news>
   </url>
 </urlset>
